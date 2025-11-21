@@ -1,0 +1,34 @@
+{
+  "mobiles": [
+    {
+      "brand": "iphone",
+      "model": "17 pro",
+      "price": "45000",
+      "storage": "512",
+      "color": "Black",
+      "instock": "true",
+      "imageUrl": "https://www.google.com/imgres?q=iphone%2017%20pro&imgurl=https%3A%2F%2Fwww.mobileana.com%2Fwp-content%2Fuploads%2F2024%2F09%2FApple-iPhone-17-Pro-Deep-Blue.webp&imgrefurl=https%3A%2F%2Fwww.mobileana.com%2Fapple-iphone-17-pro%2F&docid=A4j3WEL4WIbvrM&tbnid=aMZ4AD3E6k_GTM&vet=12ahUKEwj3oZWan_6QAxVpSGwGHciOMiIQM3oECBwQAA..i&w=600&h=600&hcb=2&ved=2ahUKEwj3oZWan_6QAxVpSGwGHciOMiIQM3oECBwQAA",
+      "id": "1"
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy s25",
+      "price": "14000",
+      "storage": "256",
+      "color": "violet",
+      "instock": "true",
+      "imageUrl": "https://www.google.com/imgres?q=samsung%20galaxy%20s25%20ultra&imgurl=https%3A%2F%2Fwww.concept-phones.com%2Fwp-content%2Fuploads%2F2025%2F01%2FSamsung-Galaxy-S25-Ultra-Blue.jpg&imgrefurl=https%3A%2F%2Fwww.concept-phones.com%2Fsamsung%2Fsamsung-galaxy-s25-ultra-stunning-in-blue-with-ultra-thin-bezels%2F&docid=goOM8i8scIJQ3M&tbnid=D-EWRtTe6s0mtM&vet=12ahUKEwjVs_fzn_6QAxVcXGwGHTjUH0cQM3oECFkQAA..i&w=1600&h=1067&hcb=2&ved=2ahUKEwjVs_fzn_6QAxVcXGwGHTjUH0cQM3oECFkQAA",
+      "id": "6056" 
+    },
+    {
+      "id": "3",
+      "brand": "Vivo",
+      "model": "v50",
+      "price": "35000",
+      "storage": "246",
+      "color": "Red",
+      "instock": "true",
+      "imageUrl": "https://www.google.com/imgres?q=Vivo%20v50&imgurl=https%3A%2F%2Frukminim2.flixcart.com%2Fimage%2F480%2F640%2Fxif0q%2Fmobile%2Fv%2Fz%2Fr%2F-original-imahc6hdfzgzczzj.jpeg%3Fq%3D90&imgrefurl=https%3A%2F%2Fwww.flipkart.com%2Fvivo-v50-5g-rose-red-128-gb%2Fp%2Fitm12bbdca230795&docid=xclw_H6jo3Jp5M&tbnid=9yskAPvENRQc-M&vet=12ahUKEwix9NOWqP6QAxXzSGwGHXUtNsEQM3oECBcQAA..i&w=480&h=563&hcb=2&ved=2ahUKEwix9NOWqP6QAxXzSGwGHXUtNsEQM3oECBcQAA"
+    }
+  ]
+}
